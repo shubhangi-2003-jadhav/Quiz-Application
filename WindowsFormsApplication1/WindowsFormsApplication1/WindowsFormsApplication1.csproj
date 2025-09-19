@@ -1,0 +1,880 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A2381B3E-87EF-4639-A36A-FCF3EB6D26F8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WindowsFormsApplication1</RootNamespace>
+    <AssemblyName>WindowsFormApplication1</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>WindowsFormsApplication1.Program</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="aboutus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="aboutus.Designer.cs">
+      <DependentUpon>aboutus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddCourse.Designer.cs">
+      <DependentUpon>AddCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Coursesdash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Coursesdash.Designer.cs">
+      <DependentUpon>Coursesdash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cpp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cpp.Designer.cs">
+      <DependentUpon>Cpp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CSS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CSS.Designer.cs">
+      <DependentUpon>CSS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataStructure.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DataStructure.Designer.cs">
+      <DependentUpon>DataStructure.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dotnet.cs" />
+    <Compile Include="Feedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Feedback.Designer.cs">
+      <DependentUpon>Feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddQuestion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddQuestion.Designer.cs">
+      <DependentUpon>frmAddQuestion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmResult.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmResult.Designer.cs">
+      <DependentUpon>frmResult.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Help.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Help.Designer.cs">
+      <DependentUpon>Help.cs</DependentUpon>
+    </Compile>
+    <Compile Include="html.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="html.Designer.cs">
+      <DependentUpon>html.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JavaScript.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JavaScript.Designer.cs">
+      <DependentUpon>JavaScript.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dashboard.Designer.cs">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAdminRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAdminRegistration.Designer.cs">
+      <DependentUpon>frmAdminRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSelectAdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSelectAdminLogin.Designer.cs">
+      <DependentUpon>frmSelectAdminLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStudentLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudentLogin.Designer.cs">
+      <DependentUpon>frmStudentLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTest.Designer.cs">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmChoosingTopic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmChoosingTopic.Designer.cs">
+      <DependentUpon>frmChoosingTopic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmCTopics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCTopics.Designer.cs">
+      <DependentUpon>frmCTopics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmHome.Designer.cs">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddSubject.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddSubject.Designer.cs">
+      <DependentUpon>frmAddSubject.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmJavaTopics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmJavaTopics.Designer.cs">
+      <DependentUpon>frmJavaTopics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLoginPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLoginPage.Designer.cs">
+      <DependentUpon>frmLoginPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSelectLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSelectLogin.Designer.cs">
+      <DependentUpon>frmSelectLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Php.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Php.Designer.cs">
+      <DependentUpon>Php.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="frmStudentRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudentRegistration.Designer.cs">
+      <DependentUpon>frmStudentRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Python.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Python.Designer.cs">
+      <DependentUpon>Python.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuestionsDash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QuestionsDash.Designer.cs">
+      <DependentUpon>QuestionsDash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuizDBDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuizDBDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="StudentDash.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentDash.Designer.cs">
+      <DependentUpon>StudentDash.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentFeedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentFeedback.Designer.cs">
+      <DependentUpon>StudentFeedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentMarks.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentMarks.Designer.cs">
+      <DependentUpon>StudentMarks.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Student_result.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Student_result.Designer.cs">
+      <DependentUpon>Student_result.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TotalStudentTable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TotalStudentTable.Designer.cs">
+      <DependentUpon>TotalStudentTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserAdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserAdminLogin.Designer.cs">
+      <DependentUpon>UserAdminLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewCourse.Designer.cs">
+      <DependentUpon>ViewCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ViewQuestions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ViewQuestions.Designer.cs">
+      <DependentUpon>ViewQuestions.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="aboutus.resx">
+      <DependentUpon>aboutus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddCourse.resx">
+      <DependentUpon>AddCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Coursesdash.resx">
+      <DependentUpon>Coursesdash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cpp.resx">
+      <DependentUpon>Cpp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CSS.resx">
+      <DependentUpon>CSS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DataStructure.resx">
+      <DependentUpon>DataStructure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Feedback.resx">
+      <DependentUpon>Feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddQuestion.resx">
+      <DependentUpon>frmAddQuestion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmResult.resx">
+      <DependentUpon>frmResult.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Help.resx">
+      <DependentUpon>Help.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="html.resx">
+      <DependentUpon>html.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JavaScript.resx">
+      <DependentUpon>JavaScript.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dashboard.resx">
+      <DependentUpon>Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAdminRegistration.resx">
+      <DependentUpon>frmAdminRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSelectAdminLogin.resx">
+      <DependentUpon>frmSelectAdminLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStudentLogin.resx">
+      <DependentUpon>frmStudentLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTest.resx">
+      <DependentUpon>frmTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmChoosingTopic.resx">
+      <DependentUpon>frmChoosingTopic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmCTopics.resx">
+      <DependentUpon>frmCTopics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmHome.resx">
+      <DependentUpon>frmHome.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddSubject.resx">
+      <DependentUpon>frmAddSubject.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmJavaTopics.resx">
+      <DependentUpon>frmJavaTopics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLoginPage.resx">
+      <DependentUpon>frmLoginPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSelectLogin.resx">
+      <DependentUpon>frmSelectLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Php.resx">
+      <DependentUpon>Php.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="frmStudentRegistration.resx">
+      <DependentUpon>frmStudentRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Python.resx">
+      <DependentUpon>Python.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QuestionsDash.resx">
+      <DependentUpon>QuestionsDash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentDash.resx">
+      <DependentUpon>StudentDash.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentFeedback.resx">
+      <DependentUpon>StudentFeedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentMarks.resx">
+      <DependentUpon>StudentMarks.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Student_result.resx">
+      <DependentUpon>Student_result.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TotalStudentTable.resx">
+      <DependentUpon>TotalStudentTable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserAdminLogin.resx">
+      <DependentUpon>UserAdminLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewCourse.resx">
+      <DependentUpon>ViewCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ViewQuestions.resx">
+      <DependentUpon>ViewQuestions.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="QuizDBDataSet.xsc">
+      <DependentUpon>QuizDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet.xss">
+      <DependentUpon>QuizDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet1.xsc">
+      <DependentUpon>QuizDBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet1.xss">
+      <DependentUpon>QuizDBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet2.xsc">
+      <DependentUpon>QuizDBDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet2.xss">
+      <DependentUpon>QuizDBDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet3.xsc">
+      <DependentUpon>QuizDBDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet3.xss">
+      <DependentUpon>QuizDBDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet4.xsc">
+      <DependentUpon>QuizDBDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet4.xss">
+      <DependentUpon>QuizDBDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet5.xsc">
+      <DependentUpon>QuizDBDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="QuizDBDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuizDBDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuizDBDataSet5.xss">
+      <DependentUpon>QuizDBDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\background.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Admin Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\password key.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\passwordd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adminn.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainpage.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Round shape.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_bar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_img.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_im.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cross icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cross icon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Minimize Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FulScreen icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\homme.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\homee.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashboard1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashboard2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Helpicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Helpicon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Helpicon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\aboutus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Aboutusicon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Aboutusicon1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Aboutusicon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\background1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login img.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login img1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login img2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\front2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\front21.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back31.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back4.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back5.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainpage1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back7.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back6.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainpage11.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainback2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back8.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mainpage12.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main2.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\backimg3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main4.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\back71.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main41.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main42.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\front3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main43.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login img3.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main44.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Admin Logo1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adminn1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\adminn2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Admin Logo2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\admin2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu_im1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Admin Logo3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\studentlogo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\studentlo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main45.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main46.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main47.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main48.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main49.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main410.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main411.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main412.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main413.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main414.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main415.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main416.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main417.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main418.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main419.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main420.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main421.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main422.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main423.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\studet login.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stuimge.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main424.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main425.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stuimge1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\feedback logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\feedbackm.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\plus-104.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eyeee.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\dashbrd_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stud.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\page_icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\help1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\students_icon.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pge.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\question_mark.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\marks_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main426.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main427.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main428.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\main429.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="EmployeeDB.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="QuizDB.mdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\main436.jpeg" />
+    <None Include="Resources\main435.jpeg" />
+    <None Include="Resources\main434.jpeg" />
+    <None Include="Resources\main433.jpeg" />
+    <None Include="Resources\Email.jpeg" />
+    <None Include="Resources\main432.jpeg" />
+    <None Include="Resources\main431.jpeg" />
+    <None Include="Resources\main430.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
